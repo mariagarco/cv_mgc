@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b090b" />
+  <meta name="description" content="María García Collado — Software Developer and Cybersecurity specialist." />
+  <title data-i18n="pageTitle">María García Collado — Digital Archive</title>
+  <!-- María García Collado — professional portfolio -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Cinzel:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <svg class="svg-definitions" aria-hidden="true" focusable="false">
+    <symbol id="quill-engraving" viewBox="0 0 32 48">
+      <path d="M27.8 3.2C15.5 4 5 13.5 5.1 26.1c.1 7 4.3 13.1 11.2 15.1 7.5-8 12.5-20.7 11.5-38Z" fill="none" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M5.2 45.5C10.8 31.7 18.3 18.2 27.2 4.1M7.1 31.6l8.4-2.8m-6.5 7.5 9.5-3.5m-6.8 7.1 9.6-4.3M12.1 23.5l8.4-2.1m.2-6.5 6-7.4" fill="none" stroke="currentColor" stroke-width=".72" stroke-linecap="round"/>
+      <path d="m4.1 46.2 2.3-2.1m19.4-35.3 2.4-5.7" fill="none" stroke="currentColor" stroke-width=".7" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+  <div class="language-switch" role="group" aria-label="Select language" data-i18n-aria="selectLanguage">
+    <button type="button" class="language-option" data-language="es" aria-pressed="false">ES</button>
+    <span aria-hidden="true">|</span>
+    <button type="button" class="language-option selected" data-language="en" aria-pressed="true">EN</button>
+  </div>
+  <aside class="archive-index" aria-label="Archive index" data-i18n-aria="archiveIndex">
+    <button class="index-toggle" type="button" aria-expanded="false" aria-controls="index-links"><span data-i18n="index">Index</span></button>
+    <nav id="index-links">
+      <a href="#subject"><span>01</span> <span data-i18n="navSubject">The Subject</span></a>
+      <a href="#records"><span>02</span> <span data-i18n="navRecords">Professional Records</span></a>
+      <a href="#specimens"><span>03</span> <span data-i18n="navSpecimens">Technical Specimens</span></a>
+      <a href="#education"><span>04</span> <span data-i18n="navEducation">Academic History</span></a>
+      <a href="#languages"><span>05</span> <span data-i18n="navLanguages">Linguistic Records</span></a>
+      <a href="#contact"><span>06</span> <span data-i18n="navContact">Establish Connection</span></a>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="hero" id="top" aria-labelledby="archive-title">
+      <div class="hero-frame">
+        <div class="hero-mark">
+          <a href="#records" data-i18n="navHeroRecords">PROFESSIONAL DOSSIERS</a>
+          <svg class="quill-engraving hero-quill" viewBox="0 0 32 48" aria-hidden="true"><use href="#quill-engraving"/></svg>
+          <a href="#education" data-i18n="navHeroEducation">ACADEMIC RECORDS</a>
+        </div>
+        <p class="eyebrow" data-i18n="heroEyebrow">Restricted personal dossier</p>
+        <h1 id="archive-title"><span>María García</span><span>Collado</span></h1>
+        <p class="subtitle" data-i18n="heroSubtitle">Software Developer | Cybersecurity</p>
+
+        <div class="subject-card">
+          <div>
+            <span class="label" data-i18n="subjectLabel">Subject</span>
+            <strong>María García Collado</strong>
+          </div>
+          <p data-i18n="heroDescriptor">Cybersecurity · Digital Forensics · Threat Analysis · Software Development</p>
+        </div>
+
+        <div class="classification">
+          <span data-i18n="fileNumber">FILE Nº 001</span>
+          <svg class="quill-engraving separator-quill" viewBox="0 0 32 48" aria-hidden="true"><use href="#quill-engraving"/></svg>
+          <span data-i18n="statusActive">STATUS: ACTIVE</span>
+          <svg class="quill-engraving separator-quill" viewBox="0 0 32 48" aria-hidden="true"><use href="#quill-engraving"/></svg>
+          <span data-i18n="accessRestricted">ACCESS: RESTRICTED</span>
+        </div>
+
+        <a class="open-button" href="#subject"><span data-i18n="openArchive">Open the archive</span><b aria-hidden="true">→</b></a>
+      </div>
+      <button class="seal" type="button" aria-label="Reveal hidden archival message" data-i18n-aria="revealMessage" title="Restricted marginalia" data-i18n-title="restrictedMarginalia">
+        <span>MGC</span><small>EXAMINE</small>
+      </button>
+    </section>
+
+    <section class="subject dossier" id="subject">
+      <header class="section-heading">
+        <p data-i18n="identityRecord">01 / Identity record</p>
+        <h2 data-i18n="theSubject">The Subject</h2>
+      </header>
+      <div class="subject-layout">
+        <div class="portrait dossier-paper">
+          <img class="portrait-photo" src="images/173931797.jpeg" alt="María García Collado, portrait" />
+          <div class="portrait-number">MGC</div>
+          <p><span data-i18n="identityImage">Identity image</span></p>
+          <div class="redacted">████████████</div>
+        </div>
+        <article class="subject-copy">
+          <p class="kicker">Dossier Nº 001-A</p>
+          <h3><span data-i18n="subjectHeadline">Every system has a story.</span><br><i data-i18n="subjectHeadline2">Every story hides a structure.</i></h3>
+          <p class="lede" data-i18n="subjectIntro">Software Developer with professional experience in data transformation, ETL workflows, incident investigation, data validation, software testing and technical documentation. María is currently pursuing a Postgraduate Specialization in Cybersecurity in Information Technology Environments.</p>
+          <p data-i18n="subjectInterests">She is developing practical knowledge in digital forensics, ethical hacking, network hardening, secure deployment and cybersecurity incident response. Her strong analytical and problem-solving skills support incident investigation, data integrity and cross-functional collaboration. She is passionate about cybersecurity, threat intelligence and AI-driven security solutions, and aims to apply her software development and data engineering background to security engineering.</p>
+          <blockquote><span data-i18n="marginalia001">Marginalia 001</span> <span data-i18n="marginaliaCreation">To understand the creation, one must first understand its construction.</span></blockquote>
+        </article>
+      </div>
+    </section>
+
+    <section class="records dossier" id="records">
+      <header class="section-heading">
+        <p data-i18n="chronologicalEvidence">02 / Chronological evidence</p>
+        <h2 data-i18n="professionalRecords">Professional Records</h2>
+      </header>
+
+      <div class="timeline">
+        <article class="record featured" tabindex="0">
+          <div class="record-tab" data-i18n="entryCurrent">Entry 001 · Current</div>
+          <div class="record-main">
+            <div class="record-meta">
+              <span data-i18n="murciaSpain">Murcia, Spain</span>
+              <time data-i18n="currentPeriod">Feb 2026 — Present</time>
+            </div>
+            <h3>NTT DATA</h3>
+            <p class="role" data-i18n="juniorBackend">Junior Backend Developer</p>
+            <button class="record-toggle" type="button" aria-expanded="false"><span data-i18n="examineFile">Examine file</span><b>＋</b></button>
+          </div>
+          <div class="record-detail">
+            <ul>
+              <li data-i18n="ntt1">Develop and maintain ETL workflows for reliable data transformation and processing</li>
+              <li data-i18n="ntt2">Monitor data loads, investigate incidents and troubleshoot data processing issues</li>
+              <li data-i18n="ntt3">Design and execute unit and regression tests to validate transformations and ensure reliability</li>
+              <li data-i18n="ntt4">Write, optimize and maintain SQL queries for extraction, transformation and validation</li>
+              <li data-i18n="ntt5">Document processes, incidents, test results and implemented solutions</li>
+              <li data-i18n="ntt7">Collaborate with cross-functional technical teams to coordinate solutions</li>
+            </ul>
+            <dl><dt data-i18n="competencies">Competencies</dt><dd data-i18n="competenciesList">Backend systems · SQL · ETL · Data transformation · Incident investigation · Data integrity · Testing · Technical documentation · Proactive · Cybersecurity awareness · Problem solving · Critical thinking</dd></dl>
+          </div>
+        </article>
+
+      </div>
+      <aside class="margin-note">
+        <span data-i18n="systemTraces">Every system leaves a trace.</span>
+        <svg class="footprint-track" aria-hidden="true" focusable="false">
+          <defs>
+            <pattern id="archive-footprints" width="18" height="56" patternUnits="userSpaceOnUse">
+              <g fill="none" stroke="#c58b9b" stroke-opacity=".46" stroke-width=".8">
+                <ellipse cx="4.5" cy="11" rx="2" ry="3.7" transform="rotate(-16 4.5 11)"/>
+                <ellipse cx="4.5" cy="5.8" rx="1.25" ry="1.8" transform="rotate(-16 4.5 5.8)"/>
+                <ellipse cx="13.5" cy="39" rx="2" ry="3.7" transform="rotate(16 13.5 39)"/>
+                <ellipse cx="13.5" cy="33.8" rx="1.25" ry="1.8" transform="rotate(16 13.5 33.8)"/>
+              </g>
+            </pattern>
+          </defs>
+          <rect x="0" y="0" width="18" height="100%" fill="url(#archive-footprints)"/>
+        </svg>
+      </aside>
+    </section>
+
+    <section class="specimens dossier" id="specimens">
+      <header class="section-heading">
+        <p data-i18n="laboratoryInventory">03 / Laboratory inventory</p>
+        <h2 data-i18n="technicalSpecimens">Technical Specimens</h2>
+      </header>
+
+      <div class="specimen-grid">
+        <article class="specimen"><span class="specimen-no">S–01</span><h3 data-i18n="programmingLanguages">Programming Languages</h3><ul><li>Java</li><li>Python</li><li>SQL</li><li>Dart</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul></article>
+        <article class="specimen"><span class="specimen-no">S–02</span><h3 data-i18n="frameworks">Frameworks</h3><ul><li>Flutter</li><li>JPA</li><li>Hibernate</li></ul></article>
+        <article class="specimen"><span class="specimen-no">S–03</span><h3 data-i18n="databases">Databases</h3><ul><li>SQL Server</li><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li></ul></article>
+        <article class="specimen"><span class="specimen-no">S–04</span><h3 data-i18n="developmentTools">Development Tools</h3><ul><li>Maven</li><li>Android Studio</li><li>Visual Studio Code</li><li>Git / GitHub</li><li>IntelliJ IDEA</li><li>Google Analytics</li><li>Google Ads</li></ul></article>
+      </div>
+
+      <article class="security-dossier">
+        <span class="specimen-no">S–05</span>
+        <h3 data-i18n="securityHeading">Cybersecurity training and technical investigation.</h3>
+        <p class="security-intro" data-i18n="securityIntro">My training has introduced me to digital forensics, threat analysis, network security and incident investigation. These are areas of knowledge and professional interest, supported by my software development and backend foundation.</p>
+        <div class="security-columns">
+          <div>
+            <h4 data-i18n="securityToolsHeading">Tools &amp; technologies</h4>
+            <ul class="security-tools"><li>Burp Suite</li><li>FoxyProxy</li><li>Wireshark</li><li>Autopsy</li><li>FTK Imager</li></ul>
+          </div>
+          <div>
+            <h4 data-i18n="securityKnowledgeHeading">Knowledge &amp; competencies</h4>
+            <ul class="security-knowledge">
+              <li data-i18n="forensicAnalysis">Digital forensic analysis and report preparation</li>
+              <li data-i18n="threatAnalysis">Cybersecurity threat awareness and analysis</li>
+              <li data-i18n="attackVectors">Cyberattack techniques and attack-vector analysis</li>
+              <li data-i18n="networkTraffic">Network fundamentals and traffic analysis</li>
+              <li data-i18n="cryptoRegulation">Basic cryptography and cybersecurity regulation, standards and compliance concepts</li>
+              <li data-i18n="incidentInvestigation">Technical incident investigation and root-cause analysis</li>
+              <li data-i18n="securityAwareness">Security awareness and protection of digital environments</li>
+            </ul>
+          </div>
+        </div>
+        <button class="letter-open" type="button" aria-haspopup="dialog" aria-controls="security-letter-dialog" data-i18n="exploreSecurityNotes">[ EXPLORE MY SECURITY NOTES ]</button>
+      </article>
+
+      <div class="terminal" role="region" aria-label="Archive terminal" data-i18n-aria="archiveTerminal">
+        <div class="terminal-head"><span></span><b>GHOST://SYSTEM/INVENTORY</b><time data-i18n="live">LIVE</time></div>
+        <div class="terminal-body">
+          <p><b>mgc@archive</b>:~$ <span data-i18n="terminalCommand">inventory --trace capabilities</span></p>
+          <div id="terminal-output"><span data-i18n="awaitingInspection">Awaiting inspection…</span></div>
+          <button type="button" id="terminal-run" data-i18n="runInspection">run inspection</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="education dossier" id="education">
+      <header class="section-heading">
+        <p data-i18n="intellectualLineage">04 / Intellectual lineage</p>
+        <h2 data-i18n="academicHistory">Academic History</h2>
+      </header>
+
+      <div class="catalogue">
+        <article><time>2015–2019</time><div><span data-i18n="completed">Completed</span><h3 data-i18n="degreeEnglishPhilology">Degree in English Philology</h3><p data-i18n="universityGranada">University of Granada</p></div></article>
+        <article><time>2024–2026</time><div><span data-i18n="completed">Completed</span><h3 data-i18n="crossPlatform">Higher Vocational Education in Cross-Platform Application Development</h3><p>IES Los Albares</p></div></article>
+        <article><time>2024</time><div><span data-i18n="completed">Completed</span><h3 data-i18n="advancedCyberOT">Advanced Cybersecurity in Operational Technology Environments</h3><p>Cisco</p></div></article>
+        <article><time>2025–Present</time><div><span data-i18n="inProgress">In progress</span><h3 data-i18n="cyberCourse">Cybersecurity Course</h3><p>Tokio School · Enrolled</p></div></article>
+        <article><time>2026–Present</time><div><span data-i18n="inProgress">In progress</span><h3 data-i18n="masterCyberIT">Postgraduate Specialization in Cybersecurity in Information Technology Environments</h3><p>IES Ginés Pérez Chirinos · Enrolled</p></div></article>
+      </div>
+      <p class="progression"><span data-i18n="literature">Literature</span><i></i><span data-i18n="software">Software</span><i></i><span data-i18n="cybersecurity">Cybersecurity</span></p>
+    </section>
+
+    <section class="languages dossier" id="languages">
+      <header class="section-heading">
+        <p data-i18n="linguisticRecords">05 / Linguistic records</p>
+        <h2 data-i18n="languages">Languages</h2>
+      </header>
+      <div class="language-records">
+        <article><div class="letter">ES</div><div><h3 data-i18n="spanish">Spanish</h3><p data-i18n="native">Native</p></div><span>ES</span></article>
+        <article><div class="letter">EN</div><div><h3 data-i18n="english">English</h3><p>C2</p></div><span>EN</span></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <p data-i18n="secureTransmission">06 / Secure transmission</p>
+        <h2><span data-i18n="investigationLeads">Every investigation</span> <i data-i18n="eventuallyLeads">eventually leads somewhere.</i></h2>
+        <div class="contact-grid">
+          <a href="mailto:m_gc_@outlook.es"><span data-i18n="email">Email</span><strong>m_gc_@outlook.es</strong></a>
+          <a href="http://linkedin.com/in/mariagarciacollado/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>/in/mariagarciacollado</strong></a>
+          <a href="https://github.com/mariagarco" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>github.com/mariagarco</strong></a>
+        </div>
+      </div>
+      <footer><span data-i18n="endRecord">End of accessible record</span><a href="#top" data-i18n="returnDossier">Return to dossier ↑</a></footer>
+    </section>
+  </main>
+
+  <dialog id="secret-dialog">
+    <button class="dialog-close" type="button" aria-label="Close" data-i18n-aria="close">×</button>
+    <p class="kicker" data-i18n="recoveredFragment">Recovered marginal fragment</p>
+    <h2>EV-RQ–7F</h2>
+    <p class="cipher" aria-label="Encrypted message" data-i18n-aria="encryptedMessage">M4R14 — K33P—THE—H1DD3N—V1S1BL3</p>
+    <button class="decode-button" type="button" data-i18n="decodeFragment">Decode fragment</button>
+    <p class="decoded" aria-live="polite" data-i18n="decodedMessage">Perhaps the most interesting things are the ones hidden beneath the surface.</p>
+  </dialog>
+
+  <dialog id="security-letter-dialog" class="security-letter" aria-labelledby="security-letter-title">
+    <button class="dialog-close letter-close" type="button" aria-label="Close" data-i18n-aria="close">×</button>
+    <p class="kicker" data-i18n="securityLetterLabel">Personal research notes · Confidential</p>
+    <h2 id="security-letter-title" data-i18n="securityHeading">Cybersecurity training and technical investigation.</h2>
+    <div class="letter-copy">
+      <p data-i18n="letterParagraph1">Dear reader,</p>
+      <p data-i18n="letterParagraph2">My interest in cybersecurity goes beyond understanding the technology itself.</p>
+      <p data-i18n="letterParagraph3">What fascinates me is the process of investigation: understanding how an attack happens, identifying its possible origin, examining the evidence and discovering the weaknesses that allow a problem to occur.</p>
+      <p data-i18n="letterParagraph4">I am particularly interested in digital forensics, threat analysis, network security and the investigation of security incidents.</p>
+      <p data-i18n="letterParagraph5">My technical training has allowed me to become familiar with tools such as Burp Suite, FoxyProxy, Wireshark, Autopsy and FTK Imager.</p>
+      <p data-i18n="letterParagraph6">I also have knowledge of digital forensic analysis and the preparation of forensic reports, cybersecurity threats and attack techniques, network fundamentals, basic cryptography and cybersecurity regulations.</p>
+      <p data-i18n="letterParagraph7">My background in software development and backend systems gives me another perspective: understanding how applications, databases and systems are built, how they interact and where problems can originate.</p>
+      <p data-i18n="letterParagraph8">I am particularly motivated by the idea of contributing to safer digital environments, investigating the root causes of technical problems and understanding how systems can be better protected.</p>
+      <p data-i18n="letterParagraph9">For me, cybersecurity is not only about identifying vulnerabilities. It is also about curiosity, investigation, critical thinking and building trust in digital environments.</p>
+      <p data-i18n="letterParagraph10">There is always something beneath the surface worth investigating.</p>
+      <p class="letter-signature">M</p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
