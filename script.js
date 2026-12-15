@@ -6,7 +6,7 @@ const translations = {
     navHeroEducation: 'ACADEMIC RECORDS',
     archiveIndex: 'Archive index', index: 'Index', navSubject: 'The Subject',
     navRecords: 'Professional Records', navSpecimens: 'Technical Specimens',
-    navEducation: 'Academic History', navLanguages: 'Linguistic Records',
+    navEducation: 'Academic History', navProjects: 'Projects', navLanguages: 'Linguistic Records',
     navContact: 'Establish Connection', heroEyebrow: 'Restricted personal dossier',
     heroSubtitle: 'Software Developer | Cybersecurity',
     subjectLabel: 'Subject',
@@ -76,9 +76,14 @@ const translations = {
     cyberCourse: 'Cybersecurity Course',
     masterCyberIT: 'Postgraduate Specialization in Cybersecurity in Information Technology Environments',
     literature: 'Literature', software: 'Software',
-    linguisticRecords: '05 / Linguistic records', languages: 'Languages',
+    projectArchive: '05 / Recovered artifacts', projects: 'Projects',
+    projectRecord: 'Artifact 001 · DAM final project',
+    projectDescription: 'Final project for the Higher Vocational Education in Cross-Platform Application Development (DAM): a restaurant app for managing menus and reservations.',
+    projectOpen: 'Open live project', projectPreview: 'Interactive project preview',
+    projectOnline: 'LIVE',
+    linguisticRecords: '06 / Linguistic records', languages: 'Languages',
     spanish: 'Spanish', native: 'Native', english: 'English',
-    secureTransmission: '06 / Secure transmission',
+    secureTransmission: '07 / Secure transmission',
     investigationLeads: 'Every investigation',
     eventuallyLeads: 'eventually leads somewhere',
     email: 'Email',
@@ -104,7 +109,7 @@ const translations = {
     navHeroEducation: 'ANALES ACADÉMICOS',
     archiveIndex: 'Índice del archivo', index: 'Índice',     navSubject: 'El expediente',
     navRecords: 'Experiencia profesional', navSpecimens: 'Especímenes técnicos',
-    navEducation: 'Historial académico', navLanguages: 'Registros lingüísticos',
+    navEducation: 'Historial académico', navProjects: 'Proyectos', navLanguages: 'Registros lingüísticos',
     navContact: 'Establecer conexión', heroEyebrow: 'Expediente personal restringido',
     heroSubtitle: 'Desarrolladora de Software | Ciberseguridad',
     subjectLabel: 'Perfil',
@@ -176,9 +181,14 @@ const translations = {
     cyberCourse: 'Curso de Ciberseguridad',
     masterCyberIT: 'Especialización en Ciberseguridad en Entornos de las Tecnologías de la Información',
     literature: 'Literatura', software: 'Software',
-    linguisticRecords: '05 / Registros lingüísticos', languages: 'Idiomas',
+    projectArchive: '05 / Artefactos recuperados', projects: 'Proyectos',
+    projectRecord: 'Artefacto 001 · Proyecto final de DAM',
+    projectDescription: 'Trabajo de fin de curso de DAM (Desarrollo de Aplicaciones Multiplataforma): aplicación para gestionar menús y reservas de un restaurante.',
+    projectOpen: 'Abrir proyecto', projectPreview: 'Vista previa interactiva',
+    projectOnline: 'EN DIRECTO',
+    linguisticRecords: '06 / Registros lingüísticos', languages: 'Idiomas',
     spanish: 'Español', native: 'Nativo', english: 'Inglés',
-    secureTransmission: '06 / Transmisión segura',
+    secureTransmission: '07 / Transmisión segura',
     investigationLeads: 'Toda investigación',
     eventuallyLeads: 'nos lleva a algún lugar',
     email: 'Correo electrónico',
@@ -407,7 +417,7 @@ securityLetter?.addEventListener('click', (event) => {
   if (event.target === securityLetter) securityLetter.close();
 });
 
-const revealTargets = document.querySelectorAll('.section-heading, .subject-copy, .portrait, .record, .specimen, .catalogue article, .language-records article, .contact-inner');
+const revealTargets = document.querySelectorAll('.section-heading, .subject-copy, .portrait, .record, .specimen, .catalogue article, .project-file, .language-records article, .contact-inner');
 revealTargets.forEach((target) => target.classList.add('reveal'));
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
